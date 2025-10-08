@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to Event Portal</h1>
+
+  <form action="add_event.php" method="POST" class="form-container">
+    <h2>Add Event</h2>
+    <input type="text" name="event_name" placeholder="Event Name" required>
+    <textarea name="event_desc" placeholder="Event Description" required></textarea>
+    <button type="submit">Add Event</button>
+  </form>
+
+  <div class="links">
+    <a href="view_events.php">View All Events</a>
+    <a href="dashboard.php">Dashboard</a>
+  </div>
+</body>
+</html>
